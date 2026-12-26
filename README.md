@@ -1,5 +1,7 @@
 # Nova · AI Interview Simulator
 
+[![GitHub stars](https://img.shields.io/github/stars/kritikapandey253/Nova-AI-Interview-Simulator?style=social)](https://github.com/kritikapandey253/Nova-AI-Interview-Simulator/stargazers)
+
 **A voice-based AI interview panel for any job in any industry, built on n8n.**
 Nova reads the job description, asks what a real hiring manager would ask, listens to spoken answers, probes vague ones, corrects wrong ones out loud, and ends with a skill scorecard and a learning roadmap.
 
@@ -114,6 +116,10 @@ Never commit API keys: they live only in n8n credentials.
 - Spoken answers use Chrome speech recognition
 - The microphone needs the page to be hosted outside n8n Cloud
 - Running your own copy needs Groq and Firecrawl API keys
+
+---
+
+**⭐ If you find this project useful, please give it a star.**
 
 ---
 
