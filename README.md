@@ -7,6 +7,21 @@ Nova reads the job description, asks what a real hiring manager would ask, liste
 
 ![Nova interview call](assets/interview-call.jpg)
 
+---
+
+## Table of Contents
+
+- [Meet the panel](#meet-the-panel)
+- [Features](#features)
+- [How it works](#how-it-works)
+- [Preview](#preview)
+- [Run your own copy](#run-your-own-copy)
+- [Design notes](#design-notes)
+- [What This Project Demonstrates](#what-this-project-demonstrates)
+- [Limitations](#limitations)
+
+---
+
 ## Meet the panel
 
 | Interviewer | Title | Best for |
@@ -16,6 +31,8 @@ Nova reads the job description, asks what a real hiring manager would ask, liste
 | Priya Nair | HR Business Partner | HR, people and behavioural rounds |
 
 ![The three interviewers](assets/interviewers.jpg)
+
+---
 
 ## Features
 
@@ -28,6 +45,8 @@ Nova reads the job description, asks what a real hiring manager would ask, liste
 - **Scorecard and roadmap**: score per skill vs self-rating, correct answers for every missed question, a 4 to 6 week learning plan, portfolio project ideas, and a downloadable report.
 - **HR round**: salary expectation, notice period and motivation, using only published pay data.
 - **English or Hinglish**, three interviewer styles (Friendly mentor, Professional, Tough panel), and an offline question bank fallback.
+
+---
 
 ## How it works
 
@@ -51,11 +70,15 @@ flowchart LR
 
 The API takes one endpoint with an `action` of `llm`, `search`, `scrape` or `status`, and always answers with JSON, including readable errors (for example "Groq error 401: the API key in n8n is wrong or missing").
 
-## Screens
+---
+
+## Preview
 
 | Job description | Spoken correction | Scorecard |
 | --- | --- | --- |
 | ![JD](assets/job-description.jpg) | ![Correction](assets/correction.jpg) | ![Scorecard](assets/scorecard.jpg) |
+
+---
 
 ## Run your own copy
 
@@ -66,6 +89,8 @@ The API takes one endpoint with an `action` of `llm`, `search`, `scrape` or `sta
 
 Never commit API keys: they live only in n8n credentials.
 
+---
+
 ## Design notes
 
 - The page is hosted outside n8n so Chrome can grant microphone access; n8n keeps the AI and job search.
@@ -73,7 +98,28 @@ Never commit API keys: they live only in n8n credentials.
 - Salary figures are shown only when a posting publishes them.
 - Profile settings stay in the browser; no interview data is stored on a server.
 
-## Author
+---
 
-**Kritika Pandey**, HR & People Analytics Analyst · AI automation with n8n
-[LinkedIn](https://www.linkedin.com/in/kritika-pandey-25b387420/) · [Portfolio](https://kritikapandey253.github.io/portfolio-hr-analytic/) · kritika.pandey253@gmail.com
+## What This Project Demonstrates
+
+- Building a voice interface in plain JavaScript
+- Orchestrating LLM and job-search APIs through n8n
+- Turning interview answers into scores and a learning plan
+- Keeping API keys in n8n, out of the repository
+
+---
+
+## Limitations
+
+- Spoken answers use Chrome speech recognition
+- The microphone needs the page to be hosted outside n8n Cloud
+- Running your own copy needs Groq and Firecrawl API keys
+
+---
+
+## Contact & Profile
+
+**Kritika Pandey**  
+Email: [kritika.pandey253@gmail.com](mailto:kritika.pandey253@gmail.com)  
+LinkedIn: https://www.linkedin.com/in/kritika-pandey-25b387420  
+Portfolio: https://kritikapandey253.github.io/portfolio-hr-analytic/
